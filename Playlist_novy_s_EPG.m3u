@@ -1,0 +1,305 @@
+#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
+
+# Web kanály?
+#EXTINF:-1 tvg-name="ČT 1 FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/14/%C4%8CT1.svg/revision/latest/scale-to-width-down/640?cb=20121002133513" tvg-id="ČT1.cz" group-title="Česká Televize",ČT 1 FHD
+http://88.212.15.50/live/test_ct1_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="ČT 2 FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/28/%C4%8CT2.svg/revision/latest/scale-to-width-down/640?cb=20121002133514" tvg-id="ČT2.cz" group-title="Česká Televize",ČT 2 FHD
+http://88.212.15.50/live/test_ct2_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="ČT 24 FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/fd/%C4%8CT24_2021.svg/revision/latest/scale-to-width-down/640?cb=20210505084811" tvg-id="ČT24.cz" group-title="Česká Televize",ČT 24 FHD
+http://88.212.15.50/live/ct24_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="ČT Sport FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/19/%C4%8CT_Sport_%282013%29.svg/revision/latest/scale-to-width-down/640?cb=20200511215833" tvg-id="ČT.Sport.cz" group-title="Česká Televize",ČT Sport FHD
+http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="ČT art FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e6/%C4%8CT_Art.svg/revision/latest/scale-to-width-down/640?cb=20130226201857" tvg-id="ČT.art.cz" group-title="Česká Televize",ČT art FHD
+http://88.212.15.50/live/ct_art_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="ČT Sport Plus FHD" tvg-logo="https://i.imgur.com/5JiMynW.png" tvg-id="CTSportPlus.cz" group-title="Česká Televize",ČT Sport Plus FHD
+https://santovic-test.6f.sk/sktv-forwarders/get.php?x=CTsportPlus
+#EXTINF:-1 tvg-name="Nova HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/07/Nova_CZ_2024.svg/revision/latest/scale-to-width-down/640?cb=20240809183433" tvg-id="Nova.cz" group-title="Nova" http-referrer="https://media.cms.nova.cz/",Nova HD
+http://88.212.15.50/live/nova_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Nova Cinema HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/44/Nova_Cinema_2024_logo.svg/revision/latest/scale-to-width-down/640?cb=20241205032949" tvg-id="Nova.Cinema.cz" group-title="Nova" http-referrer="https://media.cms.nova.cz/",Nova Cinema HD
+http://88.212.15.50/live/nova_cinema_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Nova Action HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8c/Nova_Action_%282021%29.svg/revision/latest/scale-to-width-down/640?cb=20210815110559" tvg-id="Nova.Action.cz" group-title="Nova" http-referrer="https://media.cms.nova.cz/",Nova Action HD
+http://88.212.15.50/live/nova_action_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Nova Fun HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ed/Nova_Fun_%282021%29.svg/revision/latest/scale-to-width-down/640?cb=20210815110106" tvg-id="Nova.Fun.cz" group-title="Nova" http-referrer="https://media.cms.nova.cz/",Nova Fun HD
+#EXTVLCOPT:http-referrer=https://media.cms.nova.cz/
+http://88.212.15.50/live/nova_fun_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-id="Nova.Gold.cz" tvg-name="Nova Krimi HD" tvg-logo="https://cs.wikipedia.org/wiki/Soubor:Nova_Krimi_Logo.webp" group-title="Nova" http-referrer="https://media.cms.nova.cz/" referrer="https://media.cms.nova.cz/",Nova Krimi HD
+#EXTVLCOPT:http-referrer=https://media.cms.nova.cz/
+http://88.212.15.50/live/nova_gold_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Nova International" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4e/TV_Nova_International_%282024%2C_blue_box%29.svg/revision/latest/scale-to-width-down/640?cb=20240825104432" tvg-id="NOVA.INT..cz" group-title="Nova",Nova International
+http://88.212.15.50/live/test_nova_int_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Prima HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/17/Prima_2013.svg/revision/latest/scale-to-width-down/640?cb=20171222083718" tvg-id="Prima.cz" group-title="Prima",Prima HD
+http://88.212.15.50/live/prima_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Prima COOL FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ed/Prima_Cool_SK.svg/revision/latest/scale-to-width-down/640?cb=20240607211121" tvg-id="Prima.COOL.cz" group-title="Prima",Prima COOL FHD
+http://88.212.15.50/live/prima_cool_cz_hevc/index.m3u8
+#EXTINF:-1 tvg-name="Prima MAX HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ad/Prima_Max.svg/revision/latest/scale-to-width-down/640?cb=20191218153216" tvg-id="Prima.Max.cz" group-title="Prima",Prima MAX HD
+http://88.212.15.50/live/test_prima_max_cz/playlist.m3u8
+#EXTINF:-1 tvg-name="Prima ZOOM HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/72/Prima_Zoom.svg/revision/latest/scale-to-width-down/640?cb=20191217083431" tvg-id="Prima.Zoom.cz" group-title="Prima",Prima ZOOM HD
+http://88.212.15.50/live/prima_zoom_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Prima Love HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3d/Prima_Love_%282011%29.svg/revision/latest/scale-to-width-down/640?cb=20200125185502" tvg-id="Prima.Love.cz" group-title="Prima",Prima Love HD
+http://88.212.15.50/live/prima_love_cz_hevc/index.m3u8
+#EXTINF:-1 tvg-name="Prima Love SK FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/82/Prima_Love_SK.svg/revision/latest/scale-to-width-down/640?cb=20240607211137" tvg-id="Prima.LOVE.SK.cz" group-title="Prima",Prima Love SK HD
+http://88.212.15.50/live/prima_love_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Prima Krimi HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5c/Prima_Krimi.svg/revision/latest/scale-to-width-down/640?cb=20191218151944" tvg-id="Prima.Krimi.cz" group-title="Prima",Prima Krimi HD
+http://88.212.15.50/live/test_prima_krimi_cz/playlist.m3u8
+#EXTINF:-1 tvg-name="Prima STAR HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6b/Prima_Star.svg/revision/latest/scale-to-width-down/640?cb=20210624140419" tvg-id="Prima.Star.cz" group-title="Prima",Prima STAR HD
+http://88.212.15.50/live/prima_star_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Prima Show HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1a/Prima_Show.svg/revision/latest/scale-to-width-down/640?cb=20211030125816" tvg-id="Prima.Show.cz" group-title="Prima",Prima Show HD
+http://88.212.15.50/live/prima_show_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="CNN Prima News HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8a/CNN_Prima_News.svg/revision/latest/scale-to-width-down/640?cb=20200502094041" tvg-id="CNN.Prima.News.cz" group-title="Prima",CNN Prima News HD
+http://santovic-test.6f.sk/sktv-forwarders/get.php?x=PrimaNews
+#EXTINF:-1 tvg-name="TV Barrandov" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/TV_Barrandov_2024.svg/revision/latest/scale-to-width-down/640?cb=20250319002815" tvg-id="TV.Barrandov.cz" group-title="Barrandov",TV Barrandov
+http://88.212.15.50/live/test_barrandov/playlist.m3u8
+#EXTINF:-1 tvg-name="Kino Barrandov" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e4/Kino_Barrandov_2024.svg/revision/latest/scale-to-width-down/640?cb=20250319002851" tvg-id="Kino.Barrandov.cz" group-title="Barrandov",Kino Barrandov
+http://88.212.15.50/live/test_kino_barrandov_sd_hevc50/playlist.m3u8
+#EXTINF:-1 tvg-name="Barrandov Krimi" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/98/Krimi_Barrandov_2024.svg/revision/latest/scale-to-width-down/640?cb=20250319002918" tvg-id="Barrandov.Krimi.cz" group-title="Barrandov",Barrandov Krimi
+http://88.212.15.50/live/test_barrandov_plus_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-name="Jednotka FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/76/Jednotka.svg/revision/latest/scale-to-width-down/640?cb=20210201182923" tvg-id="Jednotka.HD.sk" group-title="STVR",Jednotka FHD
+http://88.212.15.50/live/test_jednotka_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Dvojka FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Dvojka.svg/revision/latest/scale-to-width-down/640?cb=20210201180438" tvg-id="Dvojka.HD.sk" group-title="STVR",Dvojka FHD
+http://88.212.15.50/live/test_dvojka_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="RTVS 24 FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/66/RTVS_24_%282022%29.svg/revision/latest/scale-to-width-down/640?cb=20220409103623" tvg-id=":24.HD.sk" group-title="STVR",RTVS 24 FHD
+http://88.212.15.50/live/test_trojka_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="RTVS Šport FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/72/RTVS_%C5%A0port_%282021%29.svg/revision/latest/scale-to-width-down/640?cb=20220409134017" tvg-id=":ŠPORT.HD.sk" group-title="STVR",RTVS Šport FHD
+http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="Markíza HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/78/Mark%C3%ADza_%282022%29_II.svg/revision/latest/scale-to-width-down/640?cb=20220811144114" tvg-id="Markíza.HD.sk" group-title="Markíza" http-referrer="https://media.cms.markiza.sk/",Markíza HD
+http://88.212.15.50/live/test_markiza_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Dajto HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/47/Mark%C3%ADza_Dajto_%282022%29.svg/revision/latest/scale-to-width-down/640?cb=20220810103321" tvg-id="DAJTO.HD.sk" group-title="Markíza" http-referrer="https://media.cms.markiza.sk/",Dajto HD
+http://88.212.15.50/live/test_dajto_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Doma HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/40/Mark%C3%ADza_Doma_%282022%29.svg/revision/latest/scale-to-width-down/640?cb=20220810101429" tvg-id="Doma.HD.sk" group-title="Markíza" http-referrer="https://media.cms.markiza.sk/",Doma HD
+http://88.212.15.50/live/test_doma_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="Markíza Krimi HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f2/Mark%C3%ADza_Krimi.svg/revision/latest/scale-to-width-down/640?cb=20220503125338" tvg-id="Markíza.KRIMI.HD.sk" group-title="Markíza" http-referrer="https://media.cms.markiza.sk/",Markíza Krimi HD
+http://88.212.15.50/live/test_markiza_krimi_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="Markíza Klasik HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e4/Mark%C3%ADza_Klasik_orange.svg/revision/latest/scale-to-width-down/640?cb=20240607214836" tvg-id="Markíza.Klasik.HD.sk" group-title="Markíza" http-referrer="https://media.cms.markiza.sk/",Markíza Klasik HD
+http://88.212.15.50/live/markiza_klasik_hevc/index.m3u8
+#EXTINF:-1 tvg-name="Markíza International" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/35/Mark%C3%ADza_International_%282022%29.svg/revision/latest/scale-to-width-down/640?cb=20220811142013" tvg-id="Markíza.International.cz" group-title="Markíza International",Markíza International
+http://88.212.15.50/live/markiza_int_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="JOJ TV FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a2/Tv_joj_2020.svg/revision/latest/scale-to-width-down/640?cb=20211007202054" tvg-id="JOJ.HD.sk" group-title="JOJ" http-referrer="https://media.joj.sk/",JOJ TV FHD
+#EXTVLCOPT:http-referrer=https://media.joj.sk/
+http://88.212.15.50/live/test_joj_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="JOJ WAU FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8a/JOJ_WAU.svg/revision/latest/scale-to-width-down/640?cb=20220707180941" tvg-id="Wau.HD.sk" group-title="JOJ" http-referrer="https://media.joj.sk/",WAU FHD
+http://88.212.15.50/live/test_wau_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="JOJ Family FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/ba/JOJ_Family.svg/revision/latest/scale-to-width-down/640?cb=20191223145947" tvg-id="JOJ.Family.cz" group-title="JOJ" http-referrer="https://media.joj.sk/",JOJ Family FHD
+#EXTVLCOPT:http-referrer=https://media.joj.sk/
+http://88.212.15.50/live/joj_family_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="JOJ Cinema FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5c/JOJ_Cinema.svg/revision/latest/scale-to-width-down/640?cb=20191223151950" tvg-id="JOJ.Cinema.HD.sk" group-title="JOJ" http-referrer="https://media.joj.sk/",JOJ Cinema FHD
+#EXTVLCOPT:http-referrer=https://media.joj.sk/
+http://88.212.15.50/live/test_joj_cinema_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="JOJ Šport FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6f/JOJ_%C5%A0port.svg/revision/latest/scale-to-width-down/640?cb=20220424155042" tvg-id="JOJ.ŠPORT.HD.sk" group-title="JOJ" http-referrer="https://media.joj.sk/",JOJ Šport FHD
+http://88.212.15.50/live/test_joj_sport_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="Jojko FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f3/Jojko.svg/revision/latest/scale-to-width-down/640?cb=20230817052858" tvg-id="JOJKO.cz" group-title="JOJ" http-referrer="https://media.joj.sk/",Jojko FHD
+http://88.212.15.50/live/test_jojko_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="CS Film FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4b/CS_Film_2019.svg/revision/latest/scale-to-width-down/640?cb=20211008132200" tvg-id="CS.Film.cz" group-title="JOJ" http-referrer="https://media.joj.sk/",CS Film / CS Horror FHD
+http://88.212.15.50/live/cs_film_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="CS History FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ac/CS_History.svg/revision/latest/scale-to-width-down/640?cb=20211008132031" tvg-id="CS.History.cz" group-title="JOJ" http-referrer="https://media.joj.sk/",CS History FHD
+http://88.212.15.50/live/cs_history_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="CS Mystery FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/00/CS_Mystery.svg/revision/latest/scale-to-width-down/640?cb=20210627161832" tvg-id="CS.Mystery.cz" group-title="JOJ" http-referrer="https://media.joj.sk/",CS Mystery FHD
+http://88.212.15.50/live/cs_mystery_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="HBO FHD" tvg-id="HBO.HD.sk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c1/HBO.svg/revision/latest/scale-to-width-down/640?cb=20201126030141" group-title="Filmove",HBO FHD
+http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="HBO 2 FHD" tvg-id="HBO.2.cz" tvg-logo="https://ocdn.eu/ptv2-images/logo-migrated/hbo2.png" group-title="Filmove",HBO 2 FHD
+http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="HBO 3 FHD" tvg-id="HBO.3.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/sr/b/ba/HBO_3_logo_2016.svg" group-title="Filmove",HBO 3 FHD
+http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="Cinemax FHD" tvg-id="Cinemax.1.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/15/Cinemax_new.pngs" group-title="Filmove",Cinemax FHD
+http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="Cinemax 2 FHD" tvg-id="Cinemax.2.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c3/Cinemax_2_%282016%29.png" group-title="Filmove",Cinemax 2 FHD
+http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="Discovery FHD" tvg-id="Discovery.Channel.HD.sk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a8/Discovery_Channel_2019.svg/revision/latest/scale-to-width-down/640?cb=20210519155203" group-title="Dokumentarni",Discovery FHD
+http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="History HD" tvg-id="History.HD.sk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e8/History_2021.png/revision/latest/scale-to-width-down/640?cb=20240302050750" group-title="Dokumentarni",History HD
+http://88.212.15.50/live/test_history/playlist.m3u8
+#EXTINF:-1 tvg-name="TLC FHD" tvg-id="TLC.HD.sk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b1/TLC_%282021%29.svg/revision/latest/scale-to-width-down/640?cb=20220703193228" group-title="Dokumentarni",TLC FHD
+http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-name="Nat Geo FHD" tvg-id="NGC.HD.sk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c6/National_Geographic_2008.svg/revision/latest/scale-to-width-down/640?cb=20170701154034" group-title="Prirodopisne",Nat Geo FHD
+http://88.212.15.50/live/test_ngc/playlist.m3u8
+#EXTINF:-1 tvg-name="National Geographic Wild FHD" tvg-id="NGC.Wild.HD.sk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d9/National_Geographic_Wild_2018.svg/revision/latest/scale-to-width-down/640?cb=20180903172554" group-title="Prirodopisne",National Geographic Wild FHD
+http://88.212.15.50/live/test_ngw/playlist.m3u8
+#EXTINF:-1 tvg-name="Love Nature FHD" tvg-id="Love.Nature.HD.sk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/44/Love_Nature_%282025%29.svg/revision/latest/scale-to-width-down/640?cb=20250206095703" group-title="Prirodopisne",Love Nature FHD
+http://88.212.15.50/live/test_lovenature/playlist.m3u8
+#EXTINF:-1 tvg-name="Fishing and Hunting" tvg-id="Fishing.and.Hunting.sk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Fishing-and-hunting-logo.png/500px-Fishing-and-hunting-logo.png" group-title="Prirodopisne",Fishing and Hunting
+http://88.212.15.50/live/test_fishing_hunting/playlist.m3u8
+#EXTINF:-1 tvg-name="DVTV Extra FHD" tvg-id="DVTV.EXTRA.HD.sk" tvg-logo="https://sledovanitv.cz/cache/logos/DVTV.png" group-title="Ostatni",DVTV Extra FHD
+https://antik.streaming.tivio.studio/channels/IxLi19VRasgu94bIaXbH/index.m3u8
+#EXTINF:-1 tvg-name="Seznam TV FHD" tvg-id="Televize.Seznam.HD.sk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7f/Televize_Seznam_2018.png/revision/latest/scale-to-width-down/640?cb=20201114222642" group-title="Ostatni",Seznam TV FHD
+http://88.212.15.50/live/test_seznam_tv_atktv/playlist.m3u8
+#EXTINF:-1 tvg-name="TA3" tvg-id="TA3.HD.sk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/18/TA3_2021_SVG.svg/revision/latest/scale-to-width-down/640?cb=20220501120542" group-title="Ostatni",TA3
+http://88.212.15.50/live/test_ta3_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network FHD" tvg-id="Cartoon.Network.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/250px-Cartoon_Network_2010_logo.svg.png" group-title="Děti",Cartoon Network FHD
+http://88.212.15.50/live/test_cartoon_network_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="TV NOE HD" tvg-id="TV.Noe.cz" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/42/TV_NOE_logo.svg/revision/latest/scale-to-width-down/640?cb=20100526200617" group-title="Nabozenske",TV NOE HD
+http://88.212.15.50/live/test_noe_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Lux FHD" tvg-id="Lux.TV.HD.sk" tvg-logo="https://www.tvlux.sk/media/2023/10/652f9ed739018103555424_televizia-lux_biele-priehladne.png" group-title="Nabozenske",TV Lux FHD
+http://88.212.15.50/live/test_lux_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="Sport 1 FHD" tvg-id="Sport1.HD.sk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7c/Sport1_CEE_%282020-present%29.svg/revision/latest/scale-to-width-down/640?cb=20201006083547" group-title="Sport",Sport 1 FHD
+http://88.212.15.50/live/test_sport1_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Sport 2 FHD" tvg-id="Sport2.HD.sk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f7/Sport2_CEE_%282020-present%29.svg/revision/latest/scale-to-width-down/640?cb=20201006083639" group-title="Sport",Sport 2 FHD
+http://88.212.15.50/live/test_sport_2/playlist.m3u8
+#EXTINF:-1 tvg-name="AutoMotorSport FHD" tvg-id="Auto.Motor.Sport.HD.sk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/10/Auto_Motor_und_Sport_Channel.svg/revision/latest/scale-to-width-down/640?cb=20191119214837" group-title="Sport",AutoMotorSport FHD
+http://88.212.15.50/live/test_ams/playlist.m3u8
+#EXTINF:-1 tvg-name="Golf Channel" tvg-id="Golf.Channel.HD.sk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/96/Golf_Channel_2014.svg/revision/latest/scale-to-width-down/640?cb=20131220201925" group-title="Sport",Golf Channel
+https://dash2.antik.sk/live/test_golf_channel/playlist.m3u8
+#EXTINF:-1,prima sport
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
+#EXTINF:-1 tvg-id="Eurosport1.fr@Czechia" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Sports",Eurosport 1 Czechia
+http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="Eurosport2.fr@Czechia" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Sports",Eurosport 2 Czechia
+http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk@English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Sports",FIFA+ (1080p)
+https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="FIFAPlusWomen.uk@English" tvg-logo="https://i.imgur.com/xy9ZxVO.png" group-title="Sports",FIFA+ Women (720p)
+https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="FightBox.nl@HD" tvg-logo="https://i.imgur.com/mRsnztA.png" group-title="Sports",FightBox HD
+https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
+#EXTINF:-1 tvg-id="FoxSportsNews.au@SD" tvg-logo="https://i.imgur.com/FhMQrJk.png" group-title="News;Sports",Fox Sports News (1080p)
+https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
+#EXTINF:-1 tvg-id="NBA.TV.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="Sports",NBA TV (720p)
+http://23.237.104.106:8080/USA_NBA/index.m3u8
+#EXTINF:-1 tvg-id="NHL.Network.HD.us2" tvg-logo="https://i.imgur.com/UNZ8bef.png" group-title="Sports",NHL Network (1080p)
+https://nhl-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="RealMadridTV.es@SD" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="Sports",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Sports",Real Madrid TV (1080p)
+http://90.163.85.113:8093/stream/26/index.m3u8
+#EXTINF:-1 tvg-id="RealMadridTVEnglish.es@HD" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="Sports",Real Madrid TV English HD (1080p)
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
+#EXTINF:-1 tvg-id="Sport.sk@SD" tvg-logo="https://i.imgur.com/oAtcxNZ.png" group-title="Sports",Sport (Slovakia) (1080p)
+http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Kids",Disney Channel (Czech Republic)
+http://88.212.15.50/live/test_disney/playlist.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.cz@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Kids",Nickelodeon (Czech Republic)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_nickelodeon_hevc_25p/playlist.m3u8
+#EXTINF:-1 tvg-id="ESPNPremium.ar@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="Sports",ESPN Premium HD
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
+#EXTINF:-1 tvg-name="Nova Lady" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-lady-cz.png" tvg-id="NovaLady.cz" tvg-chno="13" tvg-country="CZ" group-title="Czech Republic",Nova Lady
+https://sktv.mxnticek.eu/new/stream.php?ch=NovaLady
+#EXTINF:-1 tvg-id="JimJam.hu@Czechia" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="Kids",JimJam Czechia
+http://88.212.15.50/live/test_jim_jam/playlist.m3u8
+#EXTINF:-1 tvg-id="Spektrum.cz" tvg-logo="https://i.imgur.com/F5Uosum.png" group-title="Documentary",Spektrum (Czech Republic)
+http://88.212.15.50/live/test_spektrum/playlist.m3u8
+#EXTINF:-1 tvg-id="Spektrum.Home.cz" tvg-logo="https://i.imgur.com/VaVi65F.png" group-title="Entertainment",Spektrum Home (Czech Republic)
+http://88.212.15.50/live/test_home_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="SlagerMuzika.cz@SD" tvg-logo="https://i.imgur.com/hKdXwrW.png" group-title="Music",Slager Muzika
+https://stream-23.mazana.tv/slagrmuzika.m3u8s
+#EXTINF:-1 tvg-id="SlagerOriginal.cz@SD" tvg-logo="https://i.imgur.com/0YjeWcq.png" group-title="Music",Slager Original
+https://stream-13.mazana.tv/slagroriginal.m3u8s
+#EXTINF:-1 tvg-id="Animal.Planet.cz" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5c/Animal_Planet_2018_%28Vertical%29.svg/revision/latest?cb=20190715124953" group-title="Undefined",Animal Planet (Czech Republic)
+http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="AXNBlack.us@CzechRepublic" tvg-logo="https://i.imgur.com/Peo1QiZ.png" group-title="Movies",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Movies",AXN Black (United States) Czech Republic
+http://88.212.15.50/live/test_black/playlist.m3u8
+#EXTINF:-1 tvg-id="AXNCEE.es@CzechRepublic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Movies",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Movies",AXN CEE Czech Republic
+http://88.212.15.50/live/test_axn/playlist.m3u8
+#EXTINF:-1 tvg-id="AXNWhite.us@CzechRepublic" tvg-logo="https://i.imgur.com/47IKxmt.png" group-title="Entertainment",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Entertainment",AXN White (United States) Czech Republic
+http://88.212.15.50/live/test_white/playlist.m3u8
+#EXTINF:-1 tvg-id="Ballcasterz.cz" tvg-logo="https://web02.antik.sk/assets/img/channels/59cd3407a28c122f4abbc7b01eff7a0c.svg" group-title="Undefined",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",Ballcasterz
+http://antik.streaming.tivio.studio/channels/yXDwkH0CbFfkhU7ZnHlT/index.m3u8
+#EXTINF:-1 tvg-id="Discovery.Channel.cz" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/Discovery_Channel_2019_symbol.svg/revision/latest?cb=20210804150956" group-title="Undefined",Discovery Channel (Czech Republic)
+http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="Disney.Junior.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Kids",like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Kids",Disney Junior (Czech Republic)
+http://88.212.15.50/live/test_disney_junior/playlist.m3u8
+#EXTINF:-1 tvg-id="Film+.cz" tvg-logo="https://i.imgur.com/OBYuY3S.png" group-title="Movies",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Movies",Film+ (Czech Republic)
+http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl@Czechia" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png" group-title="Movies",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Movies",FILMBOX+ Comedy Czechia
+http://88.212.15.50/live/test_filmbox_family_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl@Czechia" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" group-title="Movies",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Movies",FILMBOX+ Emotion Czechia
+http://88.212.15.50/live/test_film_boxextra_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusHits.pl@Czechia" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" group-title="Movies",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Movies",FILMBOX+ Hits Czechia
+http://88.212.15.50/live/test_film_boxpremium_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusLoveCrime.pl@Czechia" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png" group-title="Movies",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Movies",FILMBOX+ Love & Crime
+http://88.212.15.50/live/test_filmbox_plus_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusOne.pl@Czechia" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png" group-title="Movies",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Movies",FILMBOX+ One Czechia
+http://88.212.15.50/live/test_filmbox/playlist.m3u8
+#EXTINF:-1 tvg-id="Food.Network.cz" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/75/FN-Logo.svg/revision/latest?cb=20171221110545" group-title="Undefined",Food Network (Czech Republic)
+http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="OckoStar.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/%C3%93%C4%8Dko_Star_logo.png/960px-%C3%93%C4%8Dko_Star_logo.png" group-title="Music",Ocko Star
+https://dash4.antik.sk/live/test_ocko_star/playlist.m3u8
+#EXTINF:-1 tvg-id="OckoGold.cz@SD" tvg-logo="https://i.imgur.com/nrWNyLc.jpg" group-title="Music",Ocko Gold (540p)
+https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist.m3u8
+#EXTINF:-1 tvg-id="OckoBlack.cz@SD" tvg-logo="https://i.imgur.com/5rw9tWy.png" group-title="Music",Ocko Black
+https://dash2.antik.sk/live/test_ocko_black/playlist.m3u8
+#EXTINF:-1 tvg-id="Ocko.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/%C3%93%C4%8Dko_logo_2012.png/960px-%C3%93%C4%8Dko_logo_2012.png" group-title="Music",Ocko (540p)
+https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko.stream.1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="UTV.cz@SD" tvg-logo="https://i.imgur.com/ulfeIwM.png" group-title="Undefined",UTV (Czech Republic) (1080p)
+https://vysilani.zaktv.cz/broadcast/hls/utv/index.m3u8
+#EXTINF:-1 tvg-id="VychodoceskaTV.cz@SD" tvg-logo="https://i.imgur.com/4Wwptd3.png" group-title="Undefined",Vychodoceska TV (1080p)
+https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8
+#EXTINF:-1 tvg-id="Viasat.Explore.cz" tvg-logo="https://i.imgur.com/DyT5pKB.png" group-title="Documentary",like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Documentary",Viasat Explore (Czech Republic)
+http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Viasat.History.cz" tvg-logo="https://i.imgur.com/wRP9XA7.png" group-title="Documentary",like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Documentary",Viasat History (Czech Republic)
+http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Viasat.Nature.cz" tvg-logo="https://i.imgur.com/ousRqqD.png" group-title="Documentary",like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Documentary",Viasat Nature (Czech Republic)
+http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="Sports",beIN SPORTS XTRA (1080p)
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="BellatorMMA.us@SD" tvg-logo="https://i.imgur.com/VBKoLHk.png" group-title="Sports",Bellator MMA
+https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
+#EXTINF:-1 tvg-id="redbull_tv" tvg-name="Red Bull TV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/red-bull-tv-int.png?raw=true" group-title="Sports",Red Bull TV
+https://e7c8f7d5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVi0xX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="History2.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/960px-History2_logo_%282022%29.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Undefined",History2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_h2/playlist.m3u8
+#EXTINF:-1 tvg-id="plex.tv.UFC.plex" tvg-name="UFC" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/ufc-us.png" group-title="Sports",UFC
+https://dbrb49pjoymg4.cloudfront.net/10001/99951134/hls/playlist.m3u8?ads.xumo_channelId=99951134&ads._fw_ifa_type=&ads._fw_did=f720a592-5c2e-4a69-83ad-2f3496482443&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=UFC&ads.csid=xumo_web_UFC_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=3345&ads.xumo_contentName=UFC&ads.xumo_providerId=3345&ads.xumo_providerName=UFC&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99951134&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-id="plex.tv.PFL.MMA.plex" tvg-name="PFL MMA" tvg-logo="https://s3.us-east-1.amazonaws.com/nextmma.com/league/pfl.png" group-title="Sports",PFL MMA
+https://a883593c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1BGTE1NQV9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="99951469" tvg-name="HBO Boxing" tvg-logo="https://image.xumo.com/v1/channels/channel/99951469/168x168.png?type=color_onBlack" group-title="Combat Sports",HBO Boxing
+https://dbrb49pjoymg4.cloudfront.net/10001/99951469/hls/playlist.m3u8?ads.xumo_channelId=99951469&ads.xumo_streamId=99951469&ads.channelId=99951469&ads.channelName=WBDHBOBoxing_us&ads.caid=WBDHBOBoxing&ads.csid=xumo_web_WBDHBOBoxing_ssai&ads._fw_coppa=0&ads.xumo_contentId=4315&ads.xumo_contentName=WBDHBOBoxing&ads.xumo_providerId=4315&ads.xumo_providerName=WBDHBOBoxing&ads._fw_ifa_type=&ads._fw_did=df070799-baf5-4104-ae7c-655e9f291c64&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay
+#EXTINF:-1 tvg-id="ESPN.us@HD" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-title="Sports",ESPN (United States) HD (720p)
+http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
+#EXTINF:-1 tvg-id="EurovisionSport.uk@Europe" tvg-logo="https://images.ctfassets.net/2b1dkanupt14/1A1Z8Gcn2NkbJRzTjxuj6h/2c14436cdc5b78e746a256e9f0c11a70/eurovision-icon.png" group-title="Sports",Eurovision Sport (1080p)
+https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
+#EXTINF:-1 tvg-id="FoxSports1.us@HD" tvg-logo="https://i.imgur.com/O9BapV9.png" group-title="Sports",Fox Sports 1 (720p)
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+#EXTINF:-1 tvg-id="FoxSports2.us@HD" tvg-logo="https://imgx.fubo.tv/station_logos/fs2_c.png" group-title="Sports",Fox Sports 2 (1080p)
+http://23.237.104.27:8080/USA_FS1/index.m3u8
+#EXTINF:-1 tvg-id="KTVSportPlus.kw@SD" tvg-logo="https://i.imgur.com/l4oX0gf.png" group-title="Sports",KTV Sport Plus (1080p)
+https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist_b3500000_t64NzIwcA==.m3u8
+#EXTINF:-1 tvg-id="KTVSport.kw@SD" tvg-logo="https://i.imgur.com/R1hGX1d.png" group-title="Sports",KTV Sport (1080p)
+https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8
+#EXTINF:-1 tvg-id="Nova Sport 1.cz" tvg-name="Nova Sport 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/Nova_Sport_1_2024.png" group-title="Sport",Nova Sport 1
+http://185.188.188.237:5000/live/novasport1/playlist.m3u8
+#EXTINF:-1 tvg-id="Nova Sport 2.cz" tvg-name="Nova Sport 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6d/Nova_Sport_2_2024.png" group-title="Sport",Nova Sport 2
+http://185.188.188.237:5000/live/novasport2/playlist.m3u8
+#EXTINF:-1 tvg-id="Nova Sport 3.cz" tvg-name="Nova Sport 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/49/Nova_Sport_3.png" group-title="Sport",Nova Sport 3
+http://185.188.188.237:5000/live/novasport3/playlist.m3u8
+#EXTINF:-1 tvg-id="Nova Sport 4.cz" tvg-name="Nova Sport 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Nova_Sport_4_2024.png" group-title="Sport",Nova Sport 4
+http://185.188.188.237:5000/live/novasport4/playlist.m3u8
+#EXTINF:-1 tvg-id="Nova Sport 5.cz" tvg-name="Nova Sport 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9d/Nova_Sport_5_2024.png" group-title="Sport",Nova Sport 5
+http://185.188.188.237:5000/live/novasport5/playlist.m3u8
+#EXTINF:-1 $ExtFilter="Radio" radio="true" group-title="Slovenské rádia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Radio.svg/2048px-Radio.svg.png",Fun Radio CZ-SK
+http://stream.funradio.sk:8000/cs128.mp3
+#EXTINF:-1,canal+sport 2 SK HD
+http://185.188.188.237:5000/live/canalsport2/playlist.m3u8
+#EXTINF:-1 tvg-id="5Gold.il@SD" tvg-logo="https://i.imgur.com/zFLRfXh.png" group-title="Sports",5Gold (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="5Live.il@SD" tvg-logo="https://i.imgur.com/0yr3yvd.png" group-title="Sports",5Live (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="5Max.il@SD" tvg-logo="https://i.postimg.cc/XNmh01pH/5sport-max-il.png" group-title="Sports",5Max (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="5Sport4K.il@SD" tvg-logo="https://i.imgur.com/Msfhpqd.png" group-title="Sports",5Sport 4K (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="BicolorPlus.pe@SD" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790182833200/6a8e1eb7f5d6_640_360.png" group-title="Sports",Bicolor+ (720p)
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="BicolorPlusPremium2.pe@SD" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194132371/1e57475a9a6b_640_360.png" group-title="Sports",Bicolor+ Premium 2 (720p)
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="BicolorPlusPremium3.pe@SD" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194198636/d91910da3254_640_360.png" group-title="Sports",Bicolor+ Premium 3 (720p)
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalPlusSport1.cz@SD" tvg-logo="https://i.imgur.com/Q3WjH1Q.png" group-title="Sports",Canal+ Sport 1
+http://176.65.153.99:3001/play/a015/index.m3u8
+#EXTINF:-1 tvg-id="ESPN2.us@HD" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports",ESPN 2 HD (720p)
+http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
+#EXTINF:-1 tvg-id="Africa24Sport.fr@SD" tvg-logo="https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1" group-title="News;Sports",Africa 24 Sport (1080p)
+https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
+#EXTINF:-1 tvg-id="ESPNU.us@HD" tvg-logo="https://i.imgur.com/HiBrysh.png" group-title="Sports",ESPNU HD (720p)
+http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
+#EXTINF:-1 tvg-id="FuboSportsNetwork.us@HD" tvg-logo="https://i.imgur.com/qFNRJLb.png" group-title="Sports",Fubo Sports Network HD (1080p)
+http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test
+#EXTINF:-1 tvg-id="GloryKickboxing.us@Poland" tvg-logo="https://i.imgur.com/tS7Ub7i.png" group-title="Sports",Glory Kickboxing Poland (720p)
+https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="InterTV.it@SD" tvg-logo="https://i.imgur.com/FUTqh2L.png" group-title="Sports",Inter TV (Italy) (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
+#EXTINF:-1 tvg-id="M4Sport.hu@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d6/M4_Sport_2025.svg/revision/latest?cb=20250725212653" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Sports",M4 Sport (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.7.14/live/uatlmvixrr/index.m3u8
+#EXTINF:-1 tvg-id="MonsterJam.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png" group-title="Outdoor;Sports",Monster Jam (1080p)
+https://wurlspacemob.global.transmit.live/hls/6791101f0b2848c81efe74d7/v1/answermedia_monsterjam_1/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-name="AutoMotorSport FHD" tvg-id="Auto.Motor.Sport.HD.sk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/10/Auto_Motor_und_Sport_Channel.svg/revision/latest/scale-to-width-down/640?cb=20191119214837" group-title="Sport",AutoMotorSport FHD
+http://88.212.15.50/live/test_ams/playlist.m3u8
